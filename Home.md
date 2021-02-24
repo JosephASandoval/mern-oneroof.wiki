@@ -3,10 +3,10 @@ Welcome to the mern-oneroof wiki!
 ## MERN OneRoof
 
 
-[OneRoof Live](#)
+[OneRoof Live](https://mern-oneroof.herokuapp.com/#/)
 
-* [MVP List](https://github.com/anyqx/mern-oneroof/wiki/MVP-List)
-* [Schema](https://github.com/anyqx/mern-oneroof/wiki/schema)
-* [Sample State](https://github.com/anyqx/mern-oneroof/wiki/Sample-State)
-* [Frontend routes and components](https://github.com/anyqx/mern-oneroof/wiki/frontend-routes)
-* [Backend routes](https://github.com/anyqx/mern-oneroof/wiki/backend-routes)
+* [MVP](https://github.com/JosephASandoval/mern-oneroof/wiki/mvp-list)
+* [Schema](https://github.com/JosephASandoval/mern-oneroof/wiki/schema)
+* [Sample State](https://github.com/JosephASandoval/mern-oneroof/wiki/sample-state)
+* [Frontend routes and components](https://github.com/JosephASandoval/mern-oneroof/wiki/frontend-routes)
+* [Backend routes](https://github.com/JosephASandoval/mern-oneroof/wiki/backend-routes)
