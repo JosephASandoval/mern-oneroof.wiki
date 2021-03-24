@@ -10,6 +10,10 @@ Welcome to the mern-oneroof wiki!
 * [Technologies and Technical Challenges](https://github.com/JosephASandoval/mern-oneroof/wiki/Technologies-and-Technical-Challenges)
 * [Group Members and Work Breakdown](https://github.com/JosephASandoval/mern-oneroof/wiki/Group-Members-and-Work-Breakdown)
 
+
+***
+
+
 * [MVP](https://github.com/JosephASandoval/mern-oneroof/wiki/mvp-list)
 * [Schema](https://github.com/JosephASandoval/mern-oneroof/wiki/schema)
 * [Sample State](https://github.com/JosephASandoval/mern-oneroof/wiki/sample-state)
